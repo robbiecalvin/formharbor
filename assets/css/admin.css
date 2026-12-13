@@ -1,0 +1,18 @@
+#rclfh-form-editor {
+    overflow-x: auto;
+}
+#rclfh-fields-table {
+    min-width: 1250px;
+}
+#rclfh-fields-table input[type="text"],
+#rclfh-fields-table input[type="number"],
+#rclfh-fields-table textarea {
+    width: 100%;
+    min-width: 65px;
+}
+.rclfh-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5em;
+    margin: 1em 0;
+}

@@ -1,0 +1,32 @@
+.rclfh-form {
+    display: grid;
+    gap: 1em;
+}
+.rclfh-form .rclfh-field > label {
+    display: block;
+    margin-bottom: .35em;
+}
+.rclfh-form .rclfh-field input:not([type="checkbox"]):not([type="radio"]),
+.rclfh-form .rclfh-field textarea,
+.rclfh-form .rclfh-field select {
+    box-sizing: border-box;
+    max-width: 100%;
+    width: 100%;
+}
+.rclfh-form .rclfh-honeypot-wrap {
+    position: absolute;
+    left: -10000px;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+}
+.rclfh-form .rclfh-submit-button {
+    justify-self: start;
+}
+.rclfh-form .rclfh-error,
+.rclfh-form .rclfh-required {
+    color: #b32d2e;
+}
+.rclfh-form .rclfh-success {
+    color: #007017;
+}
